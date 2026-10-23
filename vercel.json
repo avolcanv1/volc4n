@@ -8,6 +8,14 @@
   ],
   "rewrites": [
     {
+      "source": "/branding",
+      "destination": "/branding/index.html"
+    },
+    {
+      "source": "/branding/",
+      "destination": "/branding/index.html"
+    },
+    {
       "source": "/sanity-api/:path*",
       "destination": "https://3pjczo8m.api.sanity.io/:path*"
     },
