@@ -1,0 +1,30 @@
+{
+  "titulo": "Dramatismo",
+  "cliente": "Santiago Mohar Volkow",
+  "descripcion": "Póster y créditos / intertítulos.",
+  "contacto": "andrea@volc4n.com",
+  "contrasena_sha256": "",
+  "ancho_min": 320,
+  "rondas": [
+    {
+      "id": "poster-1",
+      "fecha": "2026-12-09",
+      "titulo": "Póster · primeras direcciones",
+      "nota": "Dos caminos sobre la retícula de 9 × 12 cuadros de la película. Formato 1080 × 1440.",
+      "piezas": [
+        {
+          "id": "A",
+          "titulo": "Hoja de contactos",
+          "descripcion": "Filas de acercamiento a Rogelio, la pelirroja y Rapunzel; los demás personajes aparecen una sola vez.",
+          "imagenes": ["img/2026-12-09-a-hoja-de-contactos.jpg"]
+        },
+        {
+          "id": "B",
+          "titulo": "Retícula cruzada",
+          "descripcion": "Tres tomas que se cruzan cuadro por cuadro, como la transición de la película.",
+          "imagenes": ["img/2026-12-09-b-reticula-cruzada.jpg"]
+        }
+      ]
+    }
+  ]
+}
