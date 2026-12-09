@@ -1,0 +1,34 @@
+{
+  "titulo": "Nombre del proyecto",
+  "cliente": "Nombre del cliente",
+  "descripcion": "Qué se está diseñando, en una línea.",
+  "contacto": "andrea@volc4n.com",
+  "contrasena_sha256": "",
+  "ancho_min": 300,
+  "rondas": [
+    {
+      "id": "ronda-2",
+      "fecha": "2027-01-15",
+      "titulo": "Segunda ronda",
+      "nota": "Ajustes después de los comentarios del 10 de enero.",
+      "piezas": [
+        {
+          "id": "A",
+          "titulo": "Propuesta A, versión 2",
+          "descripcion": "",
+          "imagenes": ["img/2027-01-15-a.jpg", "img/2027-01-15-a-detalle.jpg"]
+        }
+      ]
+    },
+    {
+      "id": "ronda-1",
+      "fecha": "2027-01-08",
+      "titulo": "Primera ronda",
+      "nota": "",
+      "piezas": [
+        { "id": "A", "titulo": "Propuesta A", "imagenes": ["img/2027-01-08-a.jpg"] },
+        { "id": "B", "titulo": "Propuesta B", "imagenes": ["img/2027-01-08-b.mp4"] }
+      ]
+    }
+  ]
+}

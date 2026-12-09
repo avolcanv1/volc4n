@@ -16,12 +16,31 @@
       "destination": "/branding/index.html"
     },
     {
+      "source": "/propuestas/:proyecto",
+      "destination": "/propuestas/visor.html"
+    },
+    {
+      "source": "/propuestas/:proyecto/",
+      "destination": "/propuestas/visor.html"
+    },
+    {
       "source": "/sanity-api/:path*",
       "destination": "https://3pjczo8m.api.sanity.io/:path*"
     },
     {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/propuestas/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }
