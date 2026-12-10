@@ -4,6 +4,11 @@
       "source": "/intake",
       "destination": "/quote",
       "permanent": true
+    },
+    {
+      "source": "/dramatismo",
+      "destination": "/dramatismo/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -20,8 +25,23 @@
       "destination": "https://3pjczo8m.api.sanity.io/:path*"
     },
     {
+      "source": "/dramatismo/",
+      "destination": "/dramatismo/index.html"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/dramatismo/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }
